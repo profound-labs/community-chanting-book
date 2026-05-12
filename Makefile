@@ -4,6 +4,7 @@ VOL2=main-en-vol2
 PT_VOL1=main-pt-vol1
 ES_VOL1=main-es-vol1
 ES_VOL2=main-es-vol2
+SE_VOL1=main-se-vol1
 TH_VOL1=main-th-vol1
 
 # LATEX=lualatex
@@ -145,6 +146,14 @@ es-vol2-cover-front:
 
 es-vol2-cover-back:
 	$(LATEX) $(LATEX_OPTS) cover-back-es-vol2.tex;
+
+se-vol1:
+	cat $(SE_VOL1).fir | \
+		sed '/\\contentsfinish/d' | \
+		sort > $(SE_VOL1).fir.tmp
+	echo '\contentsfinish' >> $(SE_VOL1).fir.tmp
+	mv $(SE_VOL1).fir.tmp $(SE_VOL1).fir
+	$(LATEX) $(LATEX_OPTS) $(SE_VOL1).tex;
 
 th:
 	cat $(TH_VOL1).fir | \

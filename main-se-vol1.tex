@@ -1,0 +1,62 @@
+\documentclass[
+  babelLanguage=swedish,
+  final,
+  % showtrims,
+  % showwirebinding,
+  webversion,
+  % mixamversion,
+]{chantingbook}
+
+\usepackage{local}
+
+\title{Sångboken · Band Ett}
+\subtitle{Morgon- och Kvällsandakter (Pūjā) och Reflektioner}
+
+% \ISBN{000-0-00000-000-0}
+\editionInfo{\textit{Första upplagan}, 2026}
+
+\renewcommand\listfirstlinesname{Lista Över Första Raderna}
+
+\begin{document}
+
+\frontmatter
+
+% Not \webcover, b/c we're using \AddToShipoutPicture for cover design.
+\ifwebversion
+\input{./chapters/\theLanguage/webcover-vol1.tex}%
+\fi
+
+\cleartoverso
+\input{./chapters/\theLanguage/copyright.tex}
+
+\cleartorecto
+\tableofcontents*
+
+\clearpage
+\chapterstyle{tocchapternoskip}
+\listfirstlines*
+
+\mainmatter
+
+\input{./chapters/\theLanguage/chapters-vol1.tex}
+
+\part{Appendix}
+
+\appendixsize
+
+\input{./chapters/english/pali-phonetics-and-pronunciation.tex}
+
+\input{./chapters/\theLanguage/glossary.tex}
+
+\cleartorecto
+\input{./chapters/\theLanguage/acknowledgments.tex}
+\clearpage
+\input{./chapters/\theLanguage/copyright-details.tex}
+
+\ifmixamversion
+\emptyUntilDivisibleBy{4}
+\fi
+
+\end{document}
+
+% End of main.tex
