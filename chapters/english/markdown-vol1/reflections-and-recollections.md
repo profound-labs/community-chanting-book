@@ -2630,7 +2630,7 @@ Mahappha꜕lā ho꜓ti mahā꜓nisa꜓ṁsā'ti
 
 <div class="leader">
 
-> [Handa mayaṁ ariyaṭṭhaṅgika-magga-pāṭham bhaṇāmase]
+> [Handa mayaṁ ariyaṭṭhaṅgika-magga-pāṭhaṁ bhaṇāmase]
 
 </div>
 
@@ -4073,7 +4073,7 @@ A꜕kuppā me vi꜓mutti a꜕yam-ant꜕imā jāti natthi꜓ dāni pu꜕nabbh꜕a
 
 <div class="leader">
 
-> [Handa mayaṁ dhamma-pahaṁsāna-pāṭham bhaṇāmase]
+> [Handa mayaṁ dhamma-pahaṁsāna-pāṭhaṁ bhaṇāmase]
 
 </div>
 
