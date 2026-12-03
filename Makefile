@@ -179,6 +179,9 @@ th-preview:
 satipatthana:
 	$(LATEX) $(LATEX_OPTS) satipatthana-en.tex;
 
+satipatthana-mx:
+	$(LATEX) $(LATEX_OPTS) satipatthana-mx.tex;
+
 satipatthana-cover-front:
 	$(LATEX) $(LATEX_OPTS) cover-front-satipatthana.tex;
 
