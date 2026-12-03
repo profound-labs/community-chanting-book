@@ -4,6 +4,8 @@ VOL2=main-en-vol2
 PT_VOL1=main-pt-vol1
 ES_VOL1=main-es-vol1
 ES_VOL2=main-es-vol2
+MX_VOL1=main-mx-vol1
+MX_VOL2=main-es-vol2
 TH_VOL1=main-th-vol1
 
 # LATEX=lualatex
@@ -26,6 +28,9 @@ PT_LATEX_OPTS=-interaction=nonstopmode -halt-on-error -xelatex
 
 ES_LATEX=xelatex
 ES_LATEX_OPTS=-interaction=nonstopmode -halt-on-error -xelatex
+
+MX_LATEX=xelatex
+MX_LATEX_OPTS=-interaction=nonstopmode -halt-on-error -xelatex
 
 # PT_LATEX=lualatex
 # PT_LATEX_OPTS=-interaction=nonstopmode -halt-on-error
@@ -145,6 +150,20 @@ es-vol2-cover-front:
 
 es-vol2-cover-back:
 	$(LATEX) $(LATEX_OPTS) cover-back-es-vol2.tex;
+
+mx-vol1:
+	cat $(MX_VOL1).fir | \
+		sed '/\\contentsfinish/d' | \
+		sort > $(MX_VOL1).fir.tmp
+	echo '\contentsfinish' >> $(MX_VOL1).fir.tmp
+	mv $(MX_VOL1).fir.tmp $(MX_VOL1).fir
+	$(MX_LATEX) $(MX_LATEX_OPTS) $(MX_VOL1).tex;
+
+mx-vol1-cover-front:
+	$(LATEX) $(LATEX_OPTS) cover-front-mx-vol1.tex;
+
+mx-vol1-cover-back:
+	$(LATEX) $(LATEX_OPTS) cover-back-mx-vol1.tex;
 
 th:
 	cat $(TH_VOL1).fir | \

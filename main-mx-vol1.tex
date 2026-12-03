@@ -1,0 +1,71 @@
+\documentclass[
+  babelLanguage=mexican,
+  final,
+  %showwirebinding,
+  webversion,
+  %showtrims,
+]{chantingbook}
+
+\usepackage{local}
+\usepackage{graphicx}
+\usepackage{subcaption}
+
+\title{Libro de Cánticos}
+\subtitle{Cánticos Matinales y Vespertinos (Pūjā) y Reflexiones}
+
+% NOTE: This edition is subject to further editing. No ISBN for now.
+%\ISBN{978-1-78432-031-7}
+
+\editionInfo{\textit{Edición Mexicana}, 2027}
+
+\renewcommand\listfirstlinesname{Lista de Primeras Lineas}
+
+\begin{document}
+
+\frontmatter
+
+\thispagestyle{empty}\mbox{}
+
+% Not \webcover, b/c we're using \AddToShipoutPicture for cover design.
+\ifwebversion
+\input{./chapters/mexican/webcover-vol1.tex}%
+\fi
+
+\clearpage
+
+\cleartoverso
+\input{./chapters/mexican/copyright.tex}
+
+\cleartorecto
+\tableofcontents*
+
+\clearpage
+\chapterstyle{tocchapternoskip}
+\listfirstlines*
+
+
+\mainmatter
+
+\input{./chapters/mexican/chapters-vol1.tex}
+
+\part{Apéndice}
+%
+\appendixsize
+
+\input{./chapters/mexican/a-pronuncia-pali.tex}
+
+
+\input{./chapters/mexican/etiqueta.tex}
+
+
+\input{./chapters/mexican/glossary.tex}
+%
+\cleartorecto
+\input{./chapters/mexican/care_dhamma.tex}
+
+\clearpage
+\input{./chapters/mexican/copyright-details.tex}
+
+\emptyUntilEven
+
+\end{document}
