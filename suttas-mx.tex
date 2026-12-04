@@ -1,0 +1,53 @@
+\documentclass[
+  babelLanguage=mexican,
+  final,
+  toneMarksAbove,
+  %showtrims,
+  %showwirebinding,
+  webversion,
+  %mixamversion,
+]{chantingbook}
+
+\usepackage{local}
+\usepackage{subcaption}
+
+\title{Libro de Cánticos}
+\subtitle{Discursos}
+
+\ISBN{000-0-00000-000-0}
+\editionInfo{\textit{Edición Mexicana}, 2027}
+
+\begin{document}
+
+\frontmatter
+
+% Not \webcover, b/c we're using \AddToShipoutPicture for cover design.
+\ifwebversion
+\input{./chapters/mexican/webcover-suttas.tex}%
+\fi
+
+%\webcover{%
+%\includegraphics[height=\paperheight]{es-webcover-vol2.jpg}%
+%}
+
+\cleartoverso
+\input{./chapters/mexican/copyright.tex}
+
+\cleartorecto
+\tableofcontents*
+
+\clearpage
+\chapterstyle{tocchapternoskip}
+
+\mainmatter
+
+\input{./chapters/mexican/chapters-suttas.tex}
+
+% \part{Apéndice}
+
+\appendixsize
+
+\clearpage
+\input{./chapters/mexican/copyright-details.tex}
+
+\end{document}

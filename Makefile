@@ -182,6 +182,9 @@ satipatthana:
 satipatthana-mx:
 	$(LATEX) $(LATEX_OPTS) satipatthana-mx.tex;
 
+suttas-mx:
+	$(LATEX) $(LATEX_OPTS) suttas-mx.tex;
+
 satipatthana-cover-front:
 	$(LATEX) $(LATEX_OPTS) cover-front-satipatthana.tex;
 
