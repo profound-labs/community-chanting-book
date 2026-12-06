@@ -165,6 +165,15 @@ mx-vol1-cover-front:
 mx-vol1-cover-back:
 	$(LATEX) $(LATEX_OPTS) cover-back-mx-vol1.tex;
 
+mx-suttas:
+	$(LATEX) $(LATEX_OPTS) mx-suttas.tex;
+
+mx-suttas-cover-front:
+	$(LATEX) $(LATEX_OPTS) cover-front-mx-suttas.tex;
+
+mx-suttas-cover-back:
+	$(LATEX) $(LATEX_OPTS) cover-back-mx-suttas.tex;
+
 th:
 	cat $(TH_VOL1).fir | \
 		sed '/\\contentsfinish/d' | \
@@ -178,12 +187,6 @@ th-preview:
 
 satipatthana:
 	$(LATEX) $(LATEX_OPTS) satipatthana-en.tex;
-
-satipatthana-mx:
-	$(LATEX) $(LATEX_OPTS) satipatthana-mx.tex;
-
-suttas-mx:
-	$(LATEX) $(LATEX_OPTS) suttas-mx.tex;
 
 satipatthana-cover-front:
 	$(LATEX) $(LATEX_OPTS) cover-front-satipatthana.tex;
